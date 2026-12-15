@@ -1,0 +1,31 @@
+Practical 16
+
+Aim: To write a C program to print left-aligned and right-aligned triangle patterns using stars.
+
+Objective: To understand nested for loops and pattern printing in C.
+
+Concepts Used:
+- Nested for loops
+- Outer and inner loops
+- printf() statement
+- Escape sequence (\n)
+- Loop control variables
+
+Expected Output:
+```text
+Pattern (a):
+*
+* *
+* * *
+* * * *
+* * * * *
+* * * * * *
+
+Pattern (b):
+          *
+        * *
+      * * *
+    * * * *
+  * * * * *
+* * * * * *
+```
