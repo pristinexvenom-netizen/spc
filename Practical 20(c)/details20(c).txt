@@ -1,0 +1,21 @@
+Practical 20 (c)
+
+Aim: To write a C program to swap two numbers using a user-defined function.
+
+Objective: To understand pointers and passing addresses to functions.
+
+Concepts Used:
+- User-defined function
+- void return type
+- Pointers
+- Address operator (&)
+- Dereference operator (*)
+- Temporary variable
+- scanf() and printf()
+
+Expected Output:
+```text
+Enter two numbers: 10 20
+Before swapping: num1 = 10, num2 = 20
+After swapping: num1 = 20, num2 = 10
+```
