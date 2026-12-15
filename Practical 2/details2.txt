@@ -1,0 +1,17 @@
+**Practical 2**
+
+**Aim:** To write a C program to print "Hello, C!".
+
+**Objective:** To understand the basic syntax and structure of a C program.
+
+**Concepts Used:**
+- Header file (`stdio.h`)
+- `main()` function
+- Single-line and multi-line comments
+- `printf()` statement
+- `return 0`
+
+**Expected Output:**
+```text
+Hello, C!
+```
