@@ -1,0 +1,18 @@
+Practical 18 (ii)
+
+Aim: To write a C program to calculate the sum of even numbers from 1 to N.
+
+Objective: To understand loops and conditional statements for identifying even numbers.
+
+Concepts Used:
+- for loop
+- if statement
+- Modulus operator (%)
+- Addition operator (+)
+- scanf() and printf()
+
+Expected Output:
+```text
+Enter the value of N: 10
+Sum of even numbers from 1 to 10 = 30
+```
