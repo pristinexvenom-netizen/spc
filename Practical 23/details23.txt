@@ -1,0 +1,22 @@
+Practical 23
+
+Aim: To write a C program to find all duplicate elements in an integer array.
+
+Objective: To understand array traversal and identify repeated elements using nested loops.
+
+Concepts Used:
+- One-dimensional array
+- Nested for loops
+- if statement
+- Flag variable
+- break statement
+- Equality operator (==)
+- scanf() and printf()
+
+Expected Output:
+```text
+Enter number of elements: 7
+Enter array elements:
+1 2 3 2 4 5 3
+Duplicate elements are: 2 3
+```
