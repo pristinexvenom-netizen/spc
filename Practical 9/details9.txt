@@ -1,0 +1,26 @@
+Practical 9
+
+Aim: To write a C program to evaluate four mathematical equations using user-input values.
+
+Objective: To understand arithmetic expressions and mathematical functions in C.
+
+Concepts Used:
+- Variables and float data type
+- Arithmetic operators
+- pow() function
+- sqrt() function
+- math.h header file
+- scanf() and printf()
+
+Expected Output:
+```text
+Enter values of u, a, t, b, c and p:
+2 3 4 9 1 12
+
+Results:
+V = 14.00
+S = 32.00
+T = 18.00
+H = 15.00
+```
+  
