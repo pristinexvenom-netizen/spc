@@ -1,0 +1,21 @@
+Practical 10
+
+Aim: To write a C program to calculate grades based on marks using if-else and display remarks using switch-case.
+
+Objective: To understand decision-making statements in C.
+
+Concepts Used:
+- if-else statement
+- else-if ladder
+- switch-case statement
+- Relational and logical operators
+- break statement
+- scanf() and printf()
+
+Expected Output:
+```text
+Enter your marks (0-100): 85
+
+Grade: A
+Remarks: Very Good!
+```
