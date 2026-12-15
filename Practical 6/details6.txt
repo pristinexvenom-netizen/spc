@@ -1,0 +1,32 @@
+Practical 6
+
+Aim: To write a C program to demonstrate different data types, their sizes and arithmetic operations.
+
+Objective: To understand data types, type modifiers and the use of sizeof() in C.
+
+Concepts Used:
+- int, long, float, double and char
+- sizeof() operator
+- Data type sizes
+- Arithmetic operators (+, -, *, /)
+- printf() statement
+
+Expected Output:
+Integer: 20
+Long Integer: 100000
+Float: 10.50
+Double: 20.75
+Character: A
+
+Sizes of Data Types:
+int: 4 bytes
+long int: 8 bytes
+float: 4 bytes
+double: 8 bytes
+char: 1 byte
+
+Arithmetic Operations:
+Addition: 30
+Subtraction: 10
+Multiplication: 200
+Division: 2
