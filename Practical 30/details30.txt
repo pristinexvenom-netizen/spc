@@ -1,0 +1,35 @@
+Practical 30
+
+Aim: To write a menu-driven C program to demonstrate different string functions.
+
+Objective: To understand and perform string operations using built-in string handling functions in C.
+
+Concepts Used:
+- string.h header file
+- strlen() – finds string length
+- strcat() – joins two strings
+- strcpy() – copies one string into another
+- strcmp() – compares two strings
+- strrev() – reverses a string
+- switch-case statement
+- do-while loop
+
+Expected Output:
+Enter first string: Hello
+Enter second string: World
+
+1. strlen()
+2. strcat()
+3. strcpy()
+4. strcmp()
+5. strrev()
+6. Exit
+
+Enter your choice: 1
+Length = 5
+
+Enter your choice: 2
+Concatenated string = HelloWorld
+
+Enter your choice: 6
+Exiting program...
