@@ -1,0 +1,19 @@
+Practical 5
+
+Aim: To write a C program to declare and display variables of different data types and constants.
+
+Objective: To understand variable declaration, initialization and the use of constants and global variables in C.
+
+Concepts Used:
+- int, float and char data types
+- Global variables
+- Local variables
+- const keyword
+- printf() statement
+
+Expected Output:
+Integer value: 3
+Float value: 92.50
+Character value: A
+Constant value: 3.14
+Global variable: 100
