@@ -1,0 +1,51 @@
+Practical 7
+
+Aim: To write a C program to demonstrate different types of operators.
+
+Objective: To understand and perform different operations using operators in C.
+
+Concepts Used:
+- Arithmetic operators
+- Relational operators
+- Logical operators
+- Assignment operators
+- Increment and decrement operators
+- Bitwise operators
+- printf() statement
+
+Expected Output:
+```text
+Arithmetic Operations:
+Addition: 15
+Subtraction: 5
+Multiplication: 50
+Division: 2
+Modulus: 0
+
+Relational Operations:
+a > b: 1
+a < b: 0
+a == b: 0
+a != b: 1
+
+Logical Operations:
+a > b && b > 0: 1
+a < b || b > 0: 1
+!(a > b): 0
+
+Assignment Operations:
+x += 5: 15
+x -= 3: 12
+x *= 2: 24
+
+Increment/Decrement Operations:
+Increment: 6
+Decrement: 5
+
+Bitwise Operations:
+a & b: 0
+a | b: 15
+a ^ b: 15
+a << 1: 20
+a >> 1: 5
+```
