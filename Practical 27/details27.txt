@@ -1,0 +1,20 @@
+Practical 27
+
+Aim: To write a C program to add two distances in feet and inches using structures.
+
+Objective: To understand structures and perform addition of distances with proper unit conversion.
+
+Concepts Used:
+- Structure (`struct`)
+- Structure variables
+- Structure members
+- Arithmetic operators (+, /, %)
+- if statement
+- Unit conversion (12 inches = 1 foot)
+- scanf() and printf()
+
+Expected Output:
+Enter first distance (feet inches): 5 8
+Enter second distance (feet inches): 3 9
+
+Total Distance = 9 feet 5 inches
