@@ -1,0 +1,25 @@
+Practical 18 (iii)
+
+Aim: To write a C program to demonstrate the use of break, continue and goto statements in loops.
+
+Objective: To understand different jump statements used to control program execution.
+
+Concepts Used:
+- for loop
+- break statement
+- continue statement
+- goto statement
+- Labels
+- printf() statement
+
+Expected Output:
+```text
+Using break:
+1 2 3 4
+
+Using continue:
+1 2 3 4 6 7 8 9 10
+
+Using goto:
+1 2 3 4 5
+```
