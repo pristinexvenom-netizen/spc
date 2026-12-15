@@ -1,0 +1,19 @@
+Practical 20 (b)
+
+Aim: To write a C program to check whether a number is prime using a user-defined function.
+
+Objective: To understand functions and conditional checking in C.
+
+Concepts Used:
+- User-defined function
+- Function calling
+- for loop
+- if-else statement
+- Modulus operator (%)
+- return statement
+
+Expected Output:
+```text
+Enter a number: 7
+7 is a prime number.
+```
