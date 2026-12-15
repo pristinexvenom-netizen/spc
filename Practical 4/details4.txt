@@ -1,0 +1,24 @@
+**Practical 4**
+
+**Aim:** To write a C program to accept and display a student's name, age and marks in three subjects.
+
+**Objective:** To understand how to take user input and display output in C.
+
+**Concepts Used:**
+- Variables and data types (`char`, `int`)
+- Character arrays
+- `scanf()` statement
+- `printf()` statement
+- Address operator (`&`)
+
+**Expected Output:**
+```text
+Enter name: Rahul
+Enter age: 18
+Enter marks in three subjects: 85 90 95
+Name : Rahul
+Age : 18
+Subject 1 Marks : 85
+Subject 2 Marks : 90
+Subject 3 Marks : 95
+```
