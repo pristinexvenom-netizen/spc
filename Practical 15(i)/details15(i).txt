@@ -1,0 +1,19 @@
+Practical 15 (i)
+
+Aim: To write a C program to check whether an input alphabet is a vowel or consonant using a switch-case statement.
+
+Objective: To understand switch-case statements and character checking in C.
+
+Concepts Used:
+- switch-case statement
+- char data type
+- Multiple case labels
+- if-else statement
+- Logical AND operator (&&)
+- scanf() and printf()
+
+Expected Output:
+```text
+Enter an alphabet: A
+A is a vowel.
+```
