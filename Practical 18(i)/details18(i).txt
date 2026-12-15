@@ -1,4 +1,4 @@
-Practical 18 (a)
+Practical 18 (i)
 
 Aim: To write a C program to print the first 10 Fibonacci numbers.
 
