@@ -1,0 +1,25 @@
+Practical 21
+
+Aim: To write a C program to demonstrate different storage classes in C.
+
+Objective: To understand the use and behaviour of auto, static, register and extern storage classes.
+
+Concepts Used:
+- auto storage class
+- static storage class
+- register storage class
+- extern storage class
+- Global variables
+- Local variables
+- Function calling
+
+Expected Output:
+```text
+Extern = 100
+Auto = 11
+Static = 11
+Register = 11
+Auto = 11
+Static = 12
+Register = 11
+```
