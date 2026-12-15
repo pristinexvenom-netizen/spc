@@ -1,0 +1,18 @@
+Practical 11
+
+Aim: To write a C program to calculate the sum of the first n natural numbers using a while loop.
+
+Objective: To understand the working of while loops and iterative addition in C.
+
+Concepts Used:
+- while loop
+- int data type
+- Variables and initialization
+- Increment operator (++)
+- scanf() and printf()
+
+Expected Output:
+```text
+Enter a number: 5
+Sum of first 5 natural numbers = 15
+```
