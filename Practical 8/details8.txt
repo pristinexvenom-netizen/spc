@@ -1,0 +1,24 @@
+Practical 8
+
+Aim: To write a C program to find the maximum of three numbers using the ternary operator and demonstrate type casting.
+
+Objective: To understand the ternary operator and conversion between different data types in C.
+
+Concepts Used:
+- Ternary operator (?:)
+- int, float and char data types
+- Type casting
+- ASCII values
+- scanf() and printf()
+
+Expected Output:
+```text
+Enter three numbers:
+10 20 15
+Maximum of 10, 20 & 15: 20
+
+Type Casting:
+Integer to Float: 10.00
+Float to Integer: 15
+Character to Integer (ASCII): 65
+```
