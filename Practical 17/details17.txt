@@ -1,0 +1,23 @@
+Practical 17
+
+Aim: To write a C program to print a multiplication table pattern from 1 to 6 using nested for loops.
+
+Objective: To understand nested loops and multiplication operations for generating patterns.
+
+Concepts Used:
+- Nested for loops
+- Multiplication operator (*)
+- Loop control variables
+- printf() statement
+- Escape sequence (\n)
+- Tab character (\t)
+
+Expected Output:
+```text
+1   2   3   4   5   6
+2   4   6   8   10  12
+3   6   9   12  15  18
+4   8   12  16  20  24
+5   10  15  20  25  30
+6   12  18  24  30  36
+```
