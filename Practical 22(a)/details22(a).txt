@@ -1,0 +1,25 @@
+Practical 22 (a)
+
+Aim: To write a C program to store student marks in an array and calculate total, average, highest and lowest marks.
+
+Objective: To understand arrays and perform calculations on array elements.
+
+Concepts Used:
+- One-dimensional array
+- for loop
+- if statement
+- Total and average calculation
+- Type casting
+- scanf() and printf()
+
+Expected Output:
+```text
+Enter number of students: 5
+Enter marks of students:
+80 90 75 85 70
+
+Total Marks = 400
+Average Marks = 80.00
+Highest Marks = 90
+Lowest Marks = 70
+```
