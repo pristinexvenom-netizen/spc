@@ -1,0 +1,23 @@
+Practical 19
+
+Aim: To write a C program to display prime numbers between two intervals using a function.
+
+Objective: To understand user-defined functions and check whether a number is prime.
+
+Concepts Used:
+- User-defined function
+- Function declaration and definition
+- Function calling
+- for loop
+- if statement
+- Modulus operator (%)
+- return statement
+- scanf() and printf()
+
+Expected Output:
+```text
+Enter starting interval: 10
+Enter ending interval: 30
+Prime numbers between 10 and 30 are:
+11 13 17 19 23 29
+```
