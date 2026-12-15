@@ -1,0 +1,19 @@
+Practical 15 (ii)
+
+Aim: To write a C program to check whether a number is positive, negative or zero using switch-case statements.
+
+Objective: To understand switch-case statements and nested switch-case in C.
+
+Concepts Used:
+- switch-case statement
+- Nested switch-case
+- Relational operators
+- int data type
+- break statement
+- scanf() and printf()
+
+Expected Output:
+```text
+Enter a number: -5
+-5 is negative.
+```
