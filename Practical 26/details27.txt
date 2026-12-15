@@ -1,0 +1,38 @@
+Practical 26
+
+Aim: To write a C program to store and display the details of multiple students using structures and arrays.
+
+Objective: To understand structures and learn how to store multiple records using an array of structures.
+
+Concepts Used:
+- Structure (`struct`)
+- Array of structures
+- Structure members
+- for loop
+- scanf() and printf()
+- int, char and float data types
+
+Expected Output:
+Enter number of students: 2
+
+Enter details of student 1:
+Enter roll number: 101
+Enter name: Rahul
+Enter marks: 85
+
+Enter details of student 2:
+Enter roll number: 102
+Enter name: Priya
+Enter marks: 90
+
+----- Student Details -----
+
+Student 1
+Roll Number: 101
+Name: Rahul
+Marks: 85.00
+
+Student 2
+Roll Number: 102
+Name: Priya
+Marks: 90.00
