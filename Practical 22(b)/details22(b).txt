@@ -1,1 +1,28 @@
 
+Practical 22 (b)
+
+Aim: To write a C program to perform matrix addition using two-dimensional arrays.
+
+Objective: To understand 2D arrays and addition of matrix elements.
+
+Concepts Used:
+- Two-dimensional arrays
+- Nested for loops
+- Matrix addition
+- scanf() and printf()
+- Array indexing
+
+Expected Output:
+```text
+Enter number of rows: 2
+Enter number of columns: 2
+Enter elements of first matrix:
+1 2
+3 4
+Enter elements of second matrix:
+5 6
+7 8
+Sum of the matrices:
+6   8
+10  12
+```
