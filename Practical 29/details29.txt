@@ -1,0 +1,31 @@
+Practical 29
+
+Aim: To write a C program to store and display information of five employees using an array of structures and an array within a structure.
+
+Objective: To understand how arrays can be used with structures to store multiple employee records and salary details.
+
+Concepts Used:
+- Structure (`struct`)
+- Array of structures
+- Array within a structure
+- Nested for loops
+- Structure members
+- scanf() and printf()
+
+Expected Output:
+Enter details of employee 1:
+Enter ID: 101
+Enter Name: Rahul
+Enter salary 1: 25000
+Enter salary 2: 30000
+
+(Repeat for five employees)
+
+Employee Details:
+
+ID: 101
+Name: Rahul
+Salary 1: 25000.00
+Salary 2: 30000.00
+
+(Details of the remaining employees are displayed similarly.)
