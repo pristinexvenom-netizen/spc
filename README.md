@@ -1,6 +1,6 @@
 # Structured Programming Concepts (SPC)
 
-This repository contains my Semester 1 C Programming practical assignments.
+This repository contains my Semester 1 C Programming Lab practicals.
 
 ## About
 - **Subject:** Structured Programming Concepts (SPC)
@@ -11,7 +11,6 @@ This repository contains my Semester 1 C Programming practical assignments.
 ## Contents
 - C source code (`.c` files)
 - Practical outputs
-- Compiled Practical Record (PDF)
 
 ## Topics Covered
 - Basic Input and Output
@@ -23,25 +22,7 @@ This repository contains my Semester 1 C Programming practical assignments.
 - Functions
 - Other C Programming Concepts
 
-## Repository Structure
-```text
-SPC/
-├── README.md
-├── Practical_1.c
-├── Practical_2.c
-├── ...
-└── SPC_Practical_Record.pdf
-```
-
-## How to Run
-1. Download or clone this repository.
-2. Open the `.c` file in a C compiler.
-3. Compile and run the program.
-
-```bash
-gcc Practical_1.c -o Practical_1
-./Practical_1
-```
+Thank you for visiting my repository.
 
 ## Tanvi Rana
 2610990271
